@@ -1,0 +1,47 @@
+* {
+    font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+h1{
+    background-color: brown;
+    color:burlywood;
+    text-align: center;
+    padding: 40px 0;
+}
+
+h2 {
+    color: brown;
+    margin-left: 20px;
+}
+
+body{
+    background-color: burlywood;
+    color: black;
+    margin: auto;
+}
+
+footer{
+    background-color: brown;
+    text-align: center;
+    padding: 20px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.welcome-text{
+    text-align: center;
+    font-size: 18px;
+    margin: 20px auto;
+}
+
+.projects {
+    margin-left: 20px;
+
+}
+
+footer a {
+    color: burlywood;
+    text-decoration: none;
+    font-weight: bold;
+}

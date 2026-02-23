@@ -1,0 +1,38 @@
+* {
+    font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+h1{
+    background-color: brown;
+    color:burlywood;
+    text-align: center;
+    padding: 40px 0;
+}
+
+h2 {
+    color: brown;
+    margin-left: 20px;
+}
+
+body{
+    background-color: burlywood;
+    color: black;
+    margin: auto;
+}
+
+.home-link {
+    color: brown;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.recipe-description {
+    margin: 20px;
+    font-size: 16px;
+}
+
+img {
+    display: block;
+    margin: 20px auto;
+}
